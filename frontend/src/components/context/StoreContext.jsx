@@ -60,9 +60,9 @@ const fetchFoodList = async () => {
 
     const backendFood = data.map(item => ({
       ...item,
-   image: item.image.startsWith("http")
+       image: item.image.startsWith("http")
       ? item.image                                         // Use backend URL directly
-      : image_map[item.image] || `${url}/uploads/${item.image}`  // backend uploaded images
+      : image_map[item.image] || `${url}/uploads/${item.image}`   // backend uploaded images
     }));
 
     setFoodList([

@@ -14,9 +14,9 @@ const App = () => {
   const [showLogin, setShowLogin] = useState(false);
   return (
     <>
-    {showLogin? <LoginPopup setShowLogin={setShowLogin}/>:<></>}
-    <div className='app'>
-      <Navbar setShowLogin={setShowLogin}/>
+      {showLogin && <LoginPopup setShowLogin={setShowLogin} />}
+      <div className='app'>
+      <Navbar setShowLogin={setShowLogin} />
       <Routes>
         <Route path='/' element={<Home/>}/>
         <Route path='/cart' element={<Cart/>}/>
